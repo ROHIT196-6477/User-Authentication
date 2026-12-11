@@ -1,0 +1,6 @@
+{
+  "name": "User Authentication API",
+  "description": "Secure user authentication REST API built with Node.js, Express, MongoDB, Mongoose, bcrypt, and JWT, with an interactive testing client and automated test suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
